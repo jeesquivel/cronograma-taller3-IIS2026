@@ -3,143 +3,192 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Cronograma del Curso</title>
+  <title>Cronograma EM-1613</title>
   <style>
     body {
-      font-family: Arial, sans-serif;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #333333;
       margin: 0;
       padding: 10px;
       background-color: #ffffff;
     }
+
+    .contenedor-tabla {
+      max-width: 950px;
+      margin: 10px auto;
+      border: 1px solid #d0d7de;
+      padding: 25px;
+      border-radius: 8px;
+      background-color: #ffffff;
+      box-shadow: 0 8px 24px rgba(0, 168, 204, 0.08);
+    }
+
+    .encabezado-tabla {
+      text-align: center;
+      background-color: #2c3e50;
+      padding: 20px;
+      border-radius: 6px;
+      border-bottom: 3px solid #00a8cc;
+      margin-bottom: 25px;
+    }
+
+    .encabezado-tabla h2 {
+      color: #ffffff;
+      margin: 0;
+      font-size: 1.6em;
+      font-weight: bold;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+
     table {
       width: 100%;
       border-collapse: collapse;
-      box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+      font-size: 0.95em;
     }
+
     th, td {
-      border: 1px solid #e0e0e0;
+      border: 1px solid #e1e4e8;
       padding: 12px 15px;
       text-align: left;
-      font-size: 14px;
+      line-height: 1.5;
     }
+
     th {
-      background-color: #005DA4; /* Azul institucional TEC */
+      background-color: #00a8cc;
       color: #ffffff;
       font-weight: bold;
+      text-transform: uppercase;
+      font-size: 0.9em;
+      letter-spacing: 0.5px;
     }
+
     tr:nth-child(even) {
-      background-color: #f9f9f9;
+      background-color: #f8f9fc;
     }
-    /* Estilo para la semana activa */
+
+    /* Estilo para la semana activa con la paleta del curso */
     tr.semana-activa {
-      background-color: #d1ecf1 !important;
-      border-left: 5px solid #005DA4;
+      background-color: #e6f7fa !important;
+      border-left: 5px solid #00a8cc;
       font-weight: bold;
     }
-    .badge {
+
+    .badge-semana {
       display: inline-block;
-      background-color: #005DA4;
-      color: white;
-      padding: 3px 8px;
-      border-radius: 12px;
-      font-size: 11px;
-      margin-left: 5px;
+      background-color: #2c3e50;
+      color: #00a8cc;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-size: 0.75em;
+      font-family: monospace;
+      font-weight: bold;
+      margin-left: 6px;
+      border: 1px solid #00a8cc;
     }
   </style>
 </head>
 <body>
 
-<table>
-  <thead>
-    <tr>
-      <th style="width: 25%;">Semana</th>
-      <th style="width: 40%;">Tema General</th>
-      <th style="width: 35%;">Actividades</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr data-semana="1">
-      <td>Semana 1 (20 Jul - 26 Jul)</td>
-      <td>Introducción al curso y programa</td>
-      <td>Lectura del programa y presentación</td>
-    </tr>
-    <tr data-semana="2">
-      <td>Semana 2 (27 Jul - 2 Ago)</td>
-      <td>Unidad 1: Conceptos Fundamentales</td>
-      <td>Lectura 1 y ejercicios iniciales</td>
-    </tr>
-    <tr data-semana="3">
-      <td>Semana 3 (3 Ago - 9 Ago)</td>
-      <td>Unidad 1: Profundización</td>
-      <td>Práctica guiada #1</td>
-    </tr>
-    <tr data-semana="4">
-      <td>Semana 4 (10 Ago - 16 Ago)</td>
-      <td>Unidad 2: Desarrollo Teórico</td>
-      <td>Entrega de Tarea #1</td>
-    </tr>
-    <tr data-semana="5">
-      <td>Semana 5 (17 Ago - 23 Ago)</td>
-      <td>Unidad 2: Aplicaciones Prácticas</td>
-      <td>Laboratorio / Taller #1</td>
-    </tr>
-    <tr data-semana="6">
-      <td>Semana 6 (24 Ago - 30 Ago)</td>
-      <td>Repaso y Evaluación parcial</td>
-      <td>Examen Parcial I</td>
-    </tr>
-    <tr data-semana="7">
-      <td>Semana 7 (31 Ago - 6 Sep)</td>
-      <td>Unidad 3: Nuevos Conceptos</td>
-      <td>Lectura 2</td>
-    </tr>
-    <tr data-semana="8">
-      <td>Semana 8 (7 Sep - 13 Sep)</td>
-      <td>Unidad 3: Métodos de Análisis</td>
-      <td>Práctica en clase</td>
-    </tr>
-    <tr data-semana="9">
-      <td>Semana 9 (14 Sep - 20 Sep)</td>
-      <td>Unidad 4: Integración de Conceptos</td>
-      <td>Asignación de Proyecto</td>
-    </tr>
-    <tr data-semana="10">
-      <td>Semana 10 (21 Sep - 27 Sep)</td>
-      <td>Unidad 4: Casos de Estudio</td>
-      <td>Entrega de Tarea #2</td>
-    </tr>
-    <tr data-semana="11">
-      <td>Semana 11 (28 Sep - 4 Oct)</td>
-      <td>Repaso General</td>
-      <td>Examen Parcial II</td>
-    </tr>
-    <tr data-semana="12">
-      <td>Semana 12 (5 Oct - 11 Oct)</td>
-      <td>Unidad 5: Temas Avanzados</td>
-      <td>Lectura 3</td>
-    </tr>
-    <tr data-semana="13">
-      <td>Semana 13 (12 Oct - 18 Oct)</td>
-      <td>Unidad 5: Taller de Aplicación</td>
-      <td>Avance del Proyecto Final</td>
-    </tr>
-    <tr data-semana="14">
-      <td>Semana 14 (19 Oct - 25 Oct)</td>
-      <td>Presentaciones de Proyecto</td>
-      <td>Exposiciones de estudiantes</td>
-    </tr>
-    <tr data-semana="15">
-      <td>Semana 15 (26 Oct - 1 Nov)</td>
-      <td>Cierre y Conclusiones</td>
-      <td>Entrega Final de Proyecto</td>
-    </tr>
-    <tr data-semana="16">
-      <td>Semana 16 (2 Nov - 8 Nov)</td>
-      <td>Evaluación Final</td>
-      <td>Examen Final / Cierre de actas</td>
-    </tr>
-  </tbody>
-</table>
+<div class="contenedor-tabla">
+  
+  <div class="encabezado-tabla">
+    <h2>Cronograma de Actividades</h2>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 25%;">Semana</th>
+        <th style="width: 40%;">Tema General</th>
+        <th style="width: 35%;">Actividades</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr data-semana="1">
+        <td>Semana 1 (20 Jul - 26 Jul)</td>
+        <td>Introducción al curso y enfoque STEM</td>
+        <td>Lectura del programa y presentación del curso</td>
+      </tr>
+      <tr data-semana="2">
+        <td>Semana 2 (27 Jul - 2 Ago)</td>
+        <td>Áreas STEM en la educación</td>
+        <td>Análisis de pautas, diseño y ejecución de proyectos</td>
+      </tr>
+      <tr data-semana="3">
+        <td>Semana 3 (3 Ago - 9 Ago)</td>
+        <td>Principios de Robótica Educativa</td>
+        <td>Controladores, sensores y actuadores</td>
+      </tr>
+      <tr data-semana="4">
+        <td>Semana 4 (10 Ago - 16 Ago)</td>
+        <td>Programación de plataformas robotizadas</td>
+        <td>Práctica en clase #1</td>
+      </tr>
+      <tr data-semana="5">
+        <td>Semana 5 (17 Ago - 23 Ago)</td>
+        <td>Gamificación en la Educación Matemática</td>
+        <td>Tipos, características y relación con el aula</td>
+      </tr>
+      <tr data-semana="6">
+        <td>Semana 6 (24 Ago - 30 Ago)</td>
+        <td>Gamificación y Robótica Educativa</td>
+        <td>Análisis de lecturas #1</td>
+      </tr>
+      <tr data-semana="7">
+        <td>Semana 7 (31 Ago - 6 Sep)</td>
+        <td>Diseño para Impresión 3D</td>
+        <td>Conceptos básicos de modelado tridimensional</td>
+      </tr>
+      <tr data-semana="8">
+        <td>Semana 8 (7 Sep - 13 Sep)</td>
+        <td>Programas de diseño 3D aplicados</td>
+        <td>Práctica en clase #2</td>
+      </tr>
+      <tr data-semana="9">
+        <td>Semana 9 (14 Sep - 20 Sep)</td>
+        <td>Integración STEM + Robótica + 3D</td>
+        <td>Avance del Proyecto STEM</td>
+      </tr>
+      <tr data-semana="10">
+        <td>Semana 10 (21 Sep - 27 Sep)</td>
+        <td>Desarrollo de prototipos</td>
+        <td>Práctica en clase #3</td>
+      </tr>
+      <tr data-semana="11">
+        <td>Semana 11 (28 Sep - 4 Oct)</td>
+        <td>Pruebas y calibración de proyectos</td>
+        <td>Análisis de lecturas #2</td>
+      </tr>
+      <tr data-semana="12">
+        <td>Semana 12 (5 Oct - 11 Oct)</td>
+        <td>Taller de ensamble e impresión</td>
+        <td>Práctica en clase #4</td>
+      </tr>
+      <tr data-semana="13">
+        <td>Semana 13 (12 Oct - 18 Oct)</td>
+        <td>Pruebas de campo y documentación</td>
+        <td>Entrega de borrador de proyecto</td>
+      </tr>
+      <tr data-semana="14">
+        <td>Semana 14 (19 Oct - 25 Oct)</td>
+        <td>Presentaciones de Proyectos STEM</td>
+        <td>Exposiciones y demostraciones</td>
+      </tr>
+      <tr data-semana="15">
+        <td>Semana 15 (26 Oct - 1 Nov)</td>
+        <td>Evaluación de Proyectos</td>
+        <td>Entrega Final de Proyecto STEM</td>
+      </tr>
+      <tr data-semana="16">
+        <td>Semana 16 (2 Nov - 8 Nov)</td>
+        <td>Cierre del Curso</td>
+        <td>Cierre de actas y evaluación final</td>
+      </tr>
+    </tbody>
+  </table>
+
+</div>
 
 <script>
   (function() {
@@ -151,10 +200,10 @@
     var diferenciaTiempo = hoy.getTime() - fechaInicio.getTime();
     var diasTranscurridos = Math.floor(diferenciaTiempo / (1000 * 3600 * 24));
 
-    // Determinar la semana actual
+    // Determinar semana actual
     var semanaActual = Math.floor(diasTranscurridos / 7) + 1;
 
-    // Resaltar la fila correspondiente
+    // Resaltar semana correspondiente
     var filas = document.querySelectorAll("tbody tr");
     filas.forEach(function(fila) {
       var numSemana = parseInt(fila.getAttribute("data-semana"));
@@ -162,7 +211,7 @@
         fila.classList.add("semana-activa");
         
         var celdaSemana = fila.querySelector("td");
-        celdaSemana.innerHTML += ' <span class="badge">Semana actual</span>';
+        celdaSemana.innerHTML += ' <span class="badge-semana">SEMANA ACTUAL</span>';
       }
     });
   })();
