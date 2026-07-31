@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cronograma del Curso</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 10px;
+      background-color: #ffffff;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+    }
+    th, td {
+      border: 1px solid #e0e0e0;
+      padding: 12px 15px;
+      text-align: left;
+      font-size: 14px;
+    }
+    th {
+      background-color: #005DA4; /* Azul institucional TEC */
+      color: #ffffff;
+      font-weight: bold;
+    }
+    tr:nth-child(even) {
+      background-color: #f9f9f9;
+    }
+    /* Estilo para la semana activa */
+    tr.semana-activa {
+      background-color: #d1ecf1 !important;
+      border-left: 5px solid #005DA4;
+      font-weight: bold;
+    }
+    .badge {
+      display: inline-block;
+      background-color: #005DA4;
+      color: white;
+      padding: 3px 8px;
+      border-radius: 12px;
+      font-size: 11px;
+      margin-left: 5px;
+    }
+  </style>
+</head>
+<body>
+
+<table>
+  <thead>
+    <tr>
+      <th style="width: 25%;">Semana</th>
+      <th style="width: 40%;">Tema General</th>
+      <th style="width: 35%;">Actividades</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr data-semana="1">
+      <td>Semana 1 (20 Jul - 26 Jul)</td>
+      <td>Introducción al curso y programa</td>
+      <td>Lectura del programa y presentación</td>
+    </tr>
+    <tr data-semana="2">
+      <td>Semana 2 (27 Jul - 2 Ago)</td>
+      <td>Unidad 1: Conceptos Fundamentales</td>
+      <td>Lectura 1 y ejercicios iniciales</td>
+    </tr>
+    <tr data-semana="3">
+      <td>Semana 3 (3 Ago - 9 Ago)</td>
+      <td>Unidad 1: Profundización</td>
+      <td>Práctica guiada #1</td>
+    </tr>
+    <tr data-semana="4">
+      <td>Semana 4 (10 Ago - 16 Ago)</td>
+      <td>Unidad 2: Desarrollo Teórico</td>
+      <td>Entrega de Tarea #1</td>
+    </tr>
+    <tr data-semana="5">
+      <td>Semana 5 (17 Ago - 23 Ago)</td>
+      <td>Unidad 2: Aplicaciones Prácticas</td>
+      <td>Laboratorio / Taller #1</td>
+    </tr>
+    <tr data-semana="6">
+      <td>Semana 6 (24 Ago - 30 Ago)</td>
+      <td>Repaso y Evaluación parcial</td>
+      <td>Examen Parcial I</td>
+    </tr>
+    <tr data-semana="7">
+      <td>Semana 7 (31 Ago - 6 Sep)</td>
+      <td>Unidad 3: Nuevos Conceptos</td>
+      <td>Lectura 2</td>
+    </tr>
+    <tr data-semana="8">
+      <td>Semana 8 (7 Sep - 13 Sep)</td>
+      <td>Unidad 3: Métodos de Análisis</td>
+      <td>Práctica en clase</td>
+    </tr>
+    <tr data-semana="9">
+      <td>Semana 9 (14 Sep - 20 Sep)</td>
+      <td>Unidad 4: Integración de Conceptos</td>
+      <td>Asignación de Proyecto</td>
+    </tr>
+    <tr data-semana="10">
+      <td>Semana 10 (21 Sep - 27 Sep)</td>
+      <td>Unidad 4: Casos de Estudio</td>
+      <td>Entrega de Tarea #2</td>
+    </tr>
+    <tr data-semana="11">
+      <td>Semana 11 (28 Sep - 4 Oct)</td>
+      <td>Repaso General</td>
+      <td>Examen Parcial II</td>
+    </tr>
+    <tr data-semana="12">
+      <td>Semana 12 (5 Oct - 11 Oct)</td>
+      <td>Unidad 5: Temas Avanzados</td>
+      <td>Lectura 3</td>
+    </tr>
+    <tr data-semana="13">
+      <td>Semana 13 (12 Oct - 18 Oct)</td>
+      <td>Unidad 5: Taller de Aplicación</td>
+      <td>Avance del Proyecto Final</td>
+    </tr>
+    <tr data-semana="14">
+      <td>Semana 14 (19 Oct - 25 Oct)</td>
+      <td>Presentaciones de Proyecto</td>
+      <td>Exposiciones de estudiantes</td>
+    </tr>
+    <tr data-semana="15">
+      <td>Semana 15 (26 Oct - 1 Nov)</td>
+      <td>Cierre y Conclusiones</td>
+      <td>Entrega Final de Proyecto</td>
+    </tr>
+    <tr data-semana="16">
+      <td>Semana 16 (2 Nov - 8 Nov)</td>
+      <td>Evaluación Final</td>
+      <td>Examen Final / Cierre de actas</td>
+    </tr>
+  </tbody>
+</table>
+
+<script>
+  (function() {
+    // Fecha de inicio: Lunes 20 de julio de 2026
+    var fechaInicio = new Date("2026-07-20T00:00:00");
+    var hoy = new Date();
+
+    // Calcular días transcurridos
+    var diferenciaTiempo = hoy.getTime() - fechaInicio.getTime();
+    var diasTranscurridos = Math.floor(diferenciaTiempo / (1000 * 3600 * 24));
+
+    // Determinar la semana actual
+    var semanaActual = Math.floor(diasTranscurridos / 7) + 1;
+
+    // Resaltar la fila correspondiente
+    var filas = document.querySelectorAll("tbody tr");
+    filas.forEach(function(fila) {
+      var numSemana = parseInt(fila.getAttribute("data-semana"));
+      if (numSemana === semanaActual) {
+        fila.classList.add("semana-activa");
+        
+        var celdaSemana = fila.querySelector("td");
+        celdaSemana.innerHTML += ' <span class="badge">Semana actual</span>';
+      }
+    });
+  })();
+</script>
+
+</body>
+</html>
