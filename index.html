@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Cronograma EM-1613</title>
+  <title>Cronograma de Actividades - IIS 2026</title>
   <style>
     body {
       font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -59,7 +59,7 @@
       color: #ffffff;
       font-weight: bold;
       text-transform: uppercase;
-      font-size: 0.9em;
+      font-size: 0.85em;
       letter-spacing: 0.5px;
     }
 
@@ -67,24 +67,62 @@
       background-color: #f8f9fc;
     }
 
-    /* Estilo para la semana activa con la paleta del curso */
-    tr.semana-activa {
-      background-color: #e6f7fa !important;
-      border-left: 5px solid #00a8cc;
+    /* ESTILO FERIADO - SIEMPRE TIENE PRIORIDAD PERMANENTE */
+    tr.feriado, tr.feriado td {
+      background-color: #f8d7da !important;
+      color: #721c24 !important;
       font-weight: bold;
+    }
+
+    /* ESTILO SEMANA ACTIVA (VERDE) */
+    tr.semana-activa td {
+      background-color: #d4edda !important;
+      color: #155724 !important;
+      border-top: 1px solid #c3e6cb !important;
+      border-bottom: 1px solid #c3e6cb !important;
+      font-weight: bold;
+    }
+
+    /* BORDE VERDE LIMPIO SOLO EN LA CELDA DE LA FECHA DE HOY */
+    td.celda-hoy {
+      border-left: 5px solid #28a745 !important;
     }
 
     .badge-semana {
       display: inline-block;
-      background-color: #2c3e50;
-      color: #00a8cc;
+      background-color: #28a745;
+      color: #ffffff;
+      padding: 1px 4px;
+      border-radius: 4px;
+      font-size: 0.75em;
+      font-family: monospace;
+      font-weight: bold;
+      margin-top: 4px;
+      text-align: center;
+    }
+
+    .badge-hoy {
+      display: inline-block;
+      background-color: #155724;
+      color: #ffffff;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.7em;
+      font-weight: bold;
+      margin-left: 8px;
+      text-transform: uppercase;
+    }
+
+    .badge-feriado {
+      display: inline-block;
+      background-color: #dc3545;
+      color: #ffffff;
       padding: 2px 8px;
       border-radius: 4px;
       font-size: 0.75em;
       font-family: monospace;
       font-weight: bold;
       margin-left: 6px;
-      border: 1px solid #00a8cc;
     }
   </style>
 </head>
@@ -99,91 +137,219 @@
   <table>
     <thead>
       <tr>
-        <th style="width: 25%;">Semana</th>
-        <th style="width: 40%;">Tema General</th>
-        <th style="width: 35%;">Actividades</th>
+        <th style="width: 15%;">Semana</th>
+        <th style="width: 18%;">Clase / Fecha</th>
+        <th style="width: 37%;">Tema</th>
+        <th style="width: 30%;">Actividades</th>
       </tr>
     </thead>
     <tbody>
-      <tr data-semana="1">
-        <td>Semana 1 (20 Jul - 26 Jul)</td>
-        <td>Introducción al curso y enfoque STEM</td>
-        <td>Lectura del programa y presentación del curso</td>
+      <!-- Semana 1 -->
+      <tr data-semana="1" data-fecha="2026-08-04">
+        <td rowspan="2">Semana 1</td>
+        <td>04/08/2026</td>
+        <td>1. Áreas STEM en la educación</td>
+        <td>Lectura del programa</td>
       </tr>
-      <tr data-semana="2">
-        <td>Semana 2 (27 Jul - 2 Ago)</td>
-        <td>Áreas STEM en la educación</td>
-        <td>Análisis de pautas, diseño y ejecución de proyectos</td>
+      <tr data-semana="1" data-fecha="2026-08-06">
+        <td>06/08/2026</td>
+        <td>2. Robótica educativa</td>
+        <td>---</td>
       </tr>
-      <tr data-semana="3">
-        <td>Semana 3 (3 Ago - 9 Ago)</td>
-        <td>Principios de Robótica Educativa</td>
-        <td>Controladores, sensores y actuadores</td>
+
+      <!-- Semana 2 -->
+      <tr data-semana="2" data-fecha="2026-08-11">
+        <td rowspan="2">Semana 2</td>
+        <td>11/08/2026</td>
+        <td>1. Áreas STEM en la educación</td>
+        <td>Lectura 1</td>
       </tr>
-      <tr data-semana="4">
-        <td>Semana 4 (10 Ago - 16 Ago)</td>
-        <td>Programación de plataformas robotizadas</td>
-        <td>Práctica en clase #1</td>
+      <tr data-semana="2" data-fecha="2026-08-13">
+        <td>13/08/2026</td>
+        <td>2. Robótica educativa</td>
+        <td>Inicio con Kit Arduino</td>
       </tr>
-      <tr data-semana="5">
-        <td>Semana 5 (17 Ago - 23 Ago)</td>
-        <td>Gamificación en la Educación Matemática</td>
-        <td>Tipos, características y relación con el aula</td>
+
+      <!-- Semana 3 -->
+      <tr data-semana="3" data-fecha="2026-08-18">
+        <td rowspan="2">Semana 3</td>
+        <td>18/08/2026</td>
+        <td>2. Robótica educativa</td>
+        <td>---</td>
       </tr>
-      <tr data-semana="6">
-        <td>Semana 6 (24 Ago - 30 Ago)</td>
-        <td>Gamificación y Robótica Educativa</td>
-        <td>Análisis de lecturas #1</td>
+      <tr data-semana="3" data-fecha="2026-08-20">
+        <td>20/08/2026</td>
+        <td>2. Robótica educativa</td>
+        <td>---</td>
       </tr>
-      <tr data-semana="7">
-        <td>Semana 7 (31 Ago - 6 Sep)</td>
-        <td>Diseño para Impresión 3D</td>
-        <td>Conceptos básicos de modelado tridimensional</td>
+
+      <!-- Semana 4 -->
+      <tr data-semana="4" data-fecha="2026-08-25">
+        <td rowspan="2">Semana 4</td>
+        <td>25/08/2026</td>
+        <td>2. Robótica educativa</td>
+        <td>---</td>
       </tr>
-      <tr data-semana="8">
-        <td>Semana 8 (7 Sep - 13 Sep)</td>
-        <td>Programas de diseño 3D aplicados</td>
-        <td>Práctica en clase #2</td>
+      <tr data-semana="4" data-fecha="2026-08-27">
+        <td>27/08/2026</td>
+        <td>2. Robótica educativa</td>
+        <td>---</td>
       </tr>
-      <tr data-semana="9">
-        <td>Semana 9 (14 Sep - 20 Sep)</td>
-        <td>Integración STEM + Robótica + 3D</td>
-        <td>Avance del Proyecto STEM</td>
+
+      <!-- Semana 5 -->
+      <tr data-semana="5" data-fecha="2026-09-01">
+        <td rowspan="2">Semana 5</td>
+        <td>01/09/2026</td>
+        <td>2. Robótica educativa</td>
+        <td>---</td>
       </tr>
-      <tr data-semana="10">
-        <td>Semana 10 (21 Sep - 27 Sep)</td>
-        <td>Desarrollo de prototipos</td>
-        <td>Práctica en clase #3</td>
+      <tr data-semana="5" data-fecha="2026-09-03">
+        <td>03/09/2026</td>
+        <td>2. Robótica educativa</td>
+        <td>Lectura 2</td>
       </tr>
-      <tr data-semana="11">
-        <td>Semana 11 (28 Sep - 4 Oct)</td>
-        <td>Pruebas y calibración de proyectos</td>
-        <td>Análisis de lecturas #2</td>
+
+      <!-- Semana 6 -->
+      <tr data-semana="6" data-fecha="2026-09-08">
+        <td rowspan="2">Semana 6</td>
+        <td>08/09/2026</td>
+        <td>2. Robótica educativa</td>
+        <td>---</td>
       </tr>
-      <tr data-semana="12">
-        <td>Semana 12 (5 Oct - 11 Oct)</td>
-        <td>Taller de ensamble e impresión</td>
-        <td>Práctica en clase #4</td>
+      <tr data-semana="6" data-fecha="2026-09-10">
+        <td>10/09/2026</td>
+        <td>2. Robótica educativa</td>
+        <td>---</td>
       </tr>
-      <tr data-semana="13">
-        <td>Semana 13 (12 Oct - 18 Oct)</td>
-        <td>Pruebas de campo y documentación</td>
-        <td>Entrega de borrador de proyecto</td>
+
+      <!-- Semana 7 (Feriado permanente) -->
+      <tr data-semana="7" data-fecha="2026-09-15" class="feriado">
+        <td rowspan="2">Semana 7</td>
+        <td>15/09/2026</td>
+        <td>Feriado <span class="badge-feriado">FERIADO</span></td>
+        <td>Semana MATEC</td>
       </tr>
-      <tr data-semana="14">
-        <td>Semana 14 (19 Oct - 25 Oct)</td>
-        <td>Presentaciones de Proyectos STEM</td>
-        <td>Exposiciones y demostraciones</td>
+      <tr data-semana="7" data-fecha="2026-09-17" class="feriado">
+        <td>17/09/2026</td>
+        <td>1. Áreas STEM en la educación</td>
+        <td>Semana MATEC</td>
       </tr>
-      <tr data-semana="15">
-        <td>Semana 15 (26 Oct - 1 Nov)</td>
-        <td>Evaluación de Proyectos</td>
-        <td>Entrega Final de Proyecto STEM</td>
+
+      <!-- Semana 8 -->
+      <tr data-semana="8" data-fecha="2026-09-22">
+        <td rowspan="2">Semana 8</td>
+        <td>22/09/2026</td>
+        <td>1. Áreas STEM en la educación</td>
+        <td>Proyecto parte 1</td>
       </tr>
-      <tr data-semana="16">
-        <td>Semana 16 (2 Nov - 8 Nov)</td>
-        <td>Cierre del Curso</td>
-        <td>Cierre de actas y evaluación final</td>
+      <tr data-semana="8" data-fecha="2026-09-24">
+        <td>24/09/2026</td>
+        <td>1. Áreas STEM en la educación</td>
+        <td>---</td>
+      </tr>
+
+      <!-- Semana 9 -->
+      <tr data-semana="9" data-fecha="2026-09-29">
+        <td rowspan="2">Semana 9</td>
+        <td>29/09/2026</td>
+        <td>2. Robótica educativa</td>
+        <td>---</td>
+      </tr>
+      <tr data-semana="9" data-fecha="2026-10-01">
+        <td>01/10/2026</td>
+        <td>2. Robótica educativa</td>
+        <td>Lectura 3</td>
+      </tr>
+
+      <!-- Semana 10 -->
+      <tr data-semana="10" data-fecha="2026-10-06">
+        <td rowspan="2">Semana 10</td>
+        <td>06/10/2026</td>
+        <td>Proyecto</td>
+        <td>Miniproyecto con robot</td>
+      </tr>
+      <tr data-semana="10" data-fecha="2026-10-08">
+        <td>08/10/2026</td>
+        <td>Proyecto</td>
+        <td>Miniproyecto con robot</td>
+      </tr>
+
+      <!-- Semana 11 -->
+      <tr data-semana="11" data-fecha="2026-10-13">
+        <td rowspan="2">Semana 11</td>
+        <td>13/10/2026</td>
+        <td>3. Gamificación</td>
+        <td>Proyecto parte 2</td>
+      </tr>
+      <tr data-semana="11" data-fecha="2026-10-15">
+        <td>15/10/2026</td>
+        <td>3. Gamificación</td>
+        <td>---</td>
+      </tr>
+
+      <!-- Semana 12 -->
+      <tr data-semana="12" data-fecha="2026-10-20">
+        <td rowspan="2">Semana 12</td>
+        <td>20/10/2026</td>
+        <td>3. Gamificación</td>
+        <td>---</td>
+      </tr>
+      <tr data-semana="12" data-fecha="2026-10-22">
+        <td>22/10/2026</td>
+        <td>3. Gamificación</td>
+        <td>---</td>
+      </tr>
+
+      <!-- Semana 13 -->
+      <tr data-semana="13" data-fecha="2026-10-27">
+        <td rowspan="2">Semana 13</td>
+        <td>27/10/2026</td>
+        <td>3. Gamificación</td>
+        <td>Lectura 4</td>
+      </tr>
+      <tr data-semana="13" data-fecha="2026-10-29">
+        <td>29/10/2026</td>
+        <td>3. Gamificación</td>
+        <td>---</td>
+      </tr>
+
+      <!-- Semana 14 -->
+      <tr data-semana="14" data-fecha="2026-11-03">
+        <td rowspan="2">Semana 14</td>
+        <td>03/11/2026</td>
+        <td>4. Diseño para impresión 3D</td>
+        <td>Proyecto parte 3</td>
+      </tr>
+      <tr data-semana="14" data-fecha="2026-11-05">
+        <td>05/11/2026</td>
+        <td>4. Diseño para impresión 3D</td>
+        <td>---</td>
+      </tr>
+
+      <!-- Semana 15 -->
+      <tr data-semana="15" data-fecha="2026-11-10">
+        <td rowspan="2">Semana 15</td>
+        <td>10/11/2026</td>
+        <td>Proyecto</td>
+        <td>---</td>
+      </tr>
+      <tr data-semana="15" data-fecha="2026-11-12">
+        <td>12/11/2026</td>
+        <td>Proyecto</td>
+        <td>---</td>
+      </tr>
+
+      <!-- Semana 16 -->
+      <tr data-semana="16" data-fecha="2026-11-17">
+        <td rowspan="2">Semana 16</td>
+        <td>17/11/2026</td>
+        <td>Proyecto</td>
+        <td>---</td>
+      </tr>
+      <tr data-semana="16" data-fecha="2026-11-19">
+        <td>19/11/2026</td>
+        <td>Proyecto</td>
+        <td>Entrega de proyecto final</td>
       </tr>
     </tbody>
   </table>
@@ -192,28 +358,74 @@
 
 <script>
   (function() {
-    // Fecha de inicio: Lunes 20 de julio de 2026
-    var fechaInicio = new Date("2026-07-20T00:00:00");
-    var hoy = new Date();
+    var fechaInicio = new Date("2026-08-03T00:00:00");
+    
+    // Para producción: new Date()
+    // Para probar la semana 7 (16-Sept-2026): var hoy = new Date("2026-09-16T12:00:00") ;
+    var hoy = new  Date(); 
 
-    // Calcular días transcurridos
     var diferenciaTiempo = hoy.getTime() - fechaInicio.getTime();
     var diasTranscurridos = Math.floor(diferenciaTiempo / (1000 * 3600 * 24));
 
-    // Determinar semana actual
-    var semanaActual = Math.floor(diasTranscurridos / 7) + 1;
+    if (diasTranscurridos < 0) return;
 
-    // Resaltar semana correspondiente
+    var semanaActual = Math.floor(diasTranscurridos / 7) + 1;
+    var fechaHoyStr = hoy.toISOString().split('T')[0];
+
     var filas = document.querySelectorAll("tbody tr");
+    var filasSemanaActual = [];
+
     filas.forEach(function(fila) {
+      // SI ES UNA FILA DE FERIADO, IGNORAR Y NO PINTAR VERDE
+      if (fila.classList.contains("feriado")) return;
+
       var numSemana = parseInt(fila.getAttribute("data-semana"));
       if (numSemana === semanaActual) {
         fila.classList.add("semana-activa");
+        filasSemanaActual.push(fila);
         
-        var celdaSemana = fila.querySelector("td");
-        celdaSemana.innerHTML += ' <span class="badge-semana">SEMANA ACTUAL</span>';
+        var celdaSemana = fila.querySelector("td[rowspan]");
+        if (celdaSemana && !celdaSemana.querySelector('.badge-semana')) {
+          celdaSemana.innerHTML += '<br><span class="badge-semana">Semana actual</span>';
+        }
       }
     });
+
+    if (filasSemanaActual.length > 0) {
+      var filaCoincidente = null;
+
+      filasSemanaActual.forEach(function(f) {
+        if (f.getAttribute("data-fecha") === fechaHoyStr) {
+          filaCoincidente = f;
+        }
+      });
+
+      if (!filaCoincidente) {
+        var fechaSegundaClase = filasSemanaActual[1] ? filasSemanaActual[1].getAttribute("data-fecha") : "";
+        if (fechaHoyStr >= fechaSegundaClase) {
+          filaCoincidente = filasSemanaActual[1];
+        } else {
+          filaCoincidente = filasSemanaActual[0];
+        }
+      }
+
+      if (filaCoincidente) {
+        filaCoincidente.classList.add("dia-especifico");
+        
+        // Buscar exactamente la celda que contiene la fecha dentro de la fila
+        var celdas = filaCoincidente.querySelectorAll("td");
+        var celdaFecha = Array.from(celdas).find(function(td) {
+          return td.innerText.includes("/");
+        });
+
+        if (celdaFecha) {
+          celdaFecha.classList.add("celda-hoy");
+          if (!celdaFecha.querySelector('.badge-hoy')) {
+            //celdaFecha.innerHTML += ' <span class="badge-hoy">HOY</span>';
+          }
+        }
+      }
+    }
   })();
 </script>
 
